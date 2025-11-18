@@ -4,8 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Sarang Walet</title>
-    <!-- Tailwind CDN (quick prototype). For production, build with Tailwind CLI/PostCSS. -->
-    <script src="https://cdn.tailwindcss.com"></script>
+
     <script>
       // Tailwind config (colors + container)
       tailwind.config = {
@@ -22,6 +21,7 @@
         },
       };
     </script>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"
       rel="stylesheet"
@@ -411,8 +411,7 @@
         .addEventListener("click", function () {
           let cards = document.querySelectorAll(".produk-card");
 
-          let message =
-            "Berikut Rincian Barang Yang Ready:\n\n";
+          let message = "Berikut Rincian Barang Yang Ready:\n\n";
 
           cards.forEach((card, index) => {
             const nama = card.querySelector("h3")?.innerText.trim();
