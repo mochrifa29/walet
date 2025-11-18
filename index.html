@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sarang Walet</title>
+    <!-- Tailwind CDN (quick prototype). For production, build with Tailwind CLI/PostCSS. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      // Tailwind config (colors + container)
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0b6e4f",
+              accent: "#f59e0b",
+            },
+            fontFamily: {
+              sans: ["Inter", "ui-sans-serif", "system-ui"],
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="antialiased bg-slate-50 text-slate-800 font-sans">
+    <!-- NAV -->
+    <header class="backdrop-blur sticky top-0 z-50 bg-white/70 border-b">
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between"
+      >
+        <a href="#" class="flex items-center gap-3">
+          <div
+            class="w-10 h-10 rounded-lg bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white font-bold"
+          >
+            SW
+          </div>
+          <div>
+            <div class="font-semibold">Sarang Walet</div>
+          </div>
+        </a>
+        <div class="hidden md:flex gap-3">
+          <a
+            href="#kontak"
+            class="px-4 py-2 rounded-lg border border-primary text-primary text-sm hover:bg-primary/5"
+            >Hubungi</a
+          >
+          <a
+            href="#produk"
+            class="px-4 py-2 rounded-lg bg-primary text-white text-sm shadow"
+            >Lihat Produk</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <main>
+      <section
+        class="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <div>
+          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+            Sarang Walet Mentah Berkualitas<br />
+            <span class="text-primary">Langsung dari Petani</span>
+          </h1>
+
+          <p class="mt-4 text-slate-600">
+            Kami adalah petani sarang walet yang menyediakan bahan mentah
+            (kotor) langsung dari rumah walet. Siap memasok ke pengepul dengan
+            kualitas terjaga.
+          </p>
+
+          <div class="mt-6 flex gap-3">
+            <a
+              href="#produk"
+              class="px-5 py-3 rounded-lg bg-primary text-white font-medium shadow"
+              >Lihat Produk</a
+            >
+            <a
+              href="#kontak"
+              class="px-5 py-3 rounded-lg border border-slate-200 text-slate-700"
+              >Hubungi Kami</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Produk -->
+      <section id="produk" class="bg-white py-20">
+        <div class="max-w-6xl mx-auto px-6">
+          <h2 class="text-3xl font-semibold text-center">Ready Stok</h2>
+          <p class="text-center text-slate-600 mt-2 text-sm">
+            Semua bahan berikut ready stock dan siap dijual.
+          </p>
+
+          <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- ITEM TEMPLATE -->
+
+            <!-- produk 1 -->
+            <div
+              class="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
+            >
+              <!-- Video -->
+              <div class="relative bg-slate-100">
+                <video
+                  class="w-full h-56 object-cover group-hover:scale-105 transition-all duration-500"
+                  controls
+                >
+                  <source
+                    src="https://www.w3schools.com/html/mov_bbb.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+              </div>
+
+              <!-- Content -->
+              <div class="produk-card p-5">
+                <div class="flex justify-between items-start">
+                  <h3
+                    class="font-semibold text-xl text-slate-800 group-hover:text-green-700 transition"
+                  >
+                    MK Oren
+                  </h3>
+
+                  <!-- Kode -->
+                  <span
+                    class="text-xs px-2 py-1 bg-green-50 text-green-700 rounded-lg font-medium border border-blue-100"
+                  >
+                    SW-A001
+                  </span>
+                </div>
+
+                <!-- Berat -->
+                <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                  <span class="font-semibold text-slate-700">Berat:</span> 100
+                  gram
+                </p>
+              </div>
+            </div>
+
+            <!-- produk 2 -->
+            <div
+              class="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
+            >
+              <!-- Video -->
+              <div class="relative bg-slate-100">
+                <video
+                  class="w-full h-56 object-cover group-hover:scale-105 transition-all duration-500"
+                  controls
+                >
+                  <source
+                    src="https://www.w3schools.com/html/mov_bbb.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+              </div>
+
+              <!-- Content -->
+              <div class="produk-card p-5">
+                <div class="flex justify-between items-start">
+                  <h3
+                    class="font-semibold text-xl text-slate-800 group-hover:text-green-700 transition"
+                  >
+                    SDT Oren
+                  </h3>
+
+                  <!-- Kode -->
+                  <span
+                    class="text-xs px-2 py-1 bg-green-50 text-green-700 rounded-lg font-medium border border-blue-100"
+                  >
+                    SW-A002
+                  </span>
+                </div>
+
+                <!-- Berat -->
+                <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                  <span class="font-semibold text-slate-700">Berat:</span> 100
+                  gram
+                </p>
+              </div>
+            </div>
+
+            <!-- produk 3 -->
+            <div
+              class="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
+            >
+              <!-- Video -->
+              <div class="relative bg-slate-100">
+                <video
+                  class="w-full h-56 object-cover group-hover:scale-105 transition-all duration-500"
+                  controls
+                >
+                  <source
+                    src="https://www.w3schools.com/html/mov_bbb.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+              </div>
+
+              <!-- Content -->
+              <div class="produk-card p-5">
+                <div class="flex justify-between items-start">
+                  <h3
+                    class="font-semibold text-xl text-slate-800 group-hover:text-green-700 transition"
+                  >
+                    MK Krem
+                  </h3>
+
+                  <!-- Kode -->
+                  <span
+                    class="text-xs px-2 py-1 bg-green-50 text-green-700 rounded-lg font-medium border border-blue-100"
+                  >
+                    SW-A003
+                  </span>
+                </div>
+
+                <!-- Berat -->
+                <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                  <span class="font-semibold text-slate-700">Berat:</span> 100
+                  gram
+                </p>
+              </div>
+            </div>
+
+            <!-- produk 4 -->
+            <div
+              class="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
+            >
+              <!-- Video -->
+              <div class="relative bg-slate-100">
+                <video
+                  class="w-full h-56 object-cover group-hover:scale-105 transition-all duration-500"
+                  controls
+                >
+                  <source
+                    src="https://www.w3schools.com/html/mov_bbb.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+              </div>
+
+              <!-- Content -->
+              <div class="produk-card p-5">
+                <div class="flex justify-between items-start">
+                  <h3
+                    class="font-semibold text-xl text-slate-800 group-hover:text-green-700 transition"
+                  >
+                    SDT Krem
+                  </h3>
+
+                  <!-- Kode -->
+                  <span
+                    class="text-xs px-2 py-1 bg-green-50 text-green-700 rounded-lg font-medium border border-blue-100"
+                  >
+                    SW-A004
+                  </span>
+                </div>
+
+                <!-- Berat -->
+                <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                  <span class="font-semibold text-slate-700">Berat:</span> 100
+                  gram
+                </p>
+              </div>
+            </div>
+
+            <!-- produk 5 -->
+            <div
+              class="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
+            >
+              <!-- Video -->
+              <div class="relative bg-slate-100">
+                <video
+                  class="w-full h-56 object-cover group-hover:scale-105 transition-all duration-500"
+                  controls
+                >
+                  <source
+                    src="https://www.w3schools.com/html/mov_bbb.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+              </div>
+
+              <!-- Content -->
+              <div class="produk-card p-5">
+                <div class="flex justify-between items-start">
+                  <h3
+                    class="font-semibold text-xl text-slate-800 group-hover:text-green-700 transition"
+                  >
+                    MK Putih
+                  </h3>
+
+                  <!-- Kode -->
+                  <span
+                    class="text-xs px-2 py-1 bg-green-50 text-green-700 rounded-lg font-medium border border-blue-100"
+                  >
+                    SW-A005
+                  </span>
+                </div>
+
+                <!-- Berat -->
+                <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                  <span class="font-semibold text-slate-700">Berat:</span> 100
+                  gram
+                </p>
+              </div>
+            </div>
+
+            <!-- produk 6 -->
+            <div
+              class="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
+            >
+              <!-- Video -->
+              <div class="relative bg-slate-100">
+                <video
+                  class="w-full h-56 object-cover group-hover:scale-105 transition-all duration-500"
+                  controls
+                >
+                  <source
+                    src="https://www.w3schools.com/html/mov_bbb.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+              </div>
+
+              <!-- Content -->
+              <div class="produk-card p-5">
+                <div class="flex justify-between items-start">
+                  <h3
+                    class="font-semibold text-xl text-slate-800 group-hover:text-green-700 transition"
+                  >
+                    SDT Putih
+                  </h3>
+
+                  <!-- Kode -->
+                  <span
+                    class="text-xs px-2 py-1 bg-green-50 text-green-700 rounded-lg font-medium border border-blue-100"
+                  >
+                    SW-A006
+                  </span>
+                </div>
+
+                <!-- Berat -->
+                <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                  <span class="font-semibold text-slate-700">Berat:</span> 100
+                  gram
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA / Contact -->
+      <section id="kontak" class="max-w-7xl mx-auto px-6 py-16">
+        <div
+          class="rounded-2xl bg-gradient-to-r from-primary/10 to-white p-8 md:flex md:items-center md:justify-between"
+        >
+          <div>
+            <h4 class="text-xl font-semibold">Jika Berminat</h4>
+            <p class="mt-2 text-slate-600">
+              Hubungi kami langsung melalui WhatsApp untuk penawaran produk dan
+              sample.
+            </p>
+          </div>
+
+          <!-- Tombol WhatsApp -->
+          <a
+            href="#"
+            id="wa-all-btn"
+            target="_blank"
+            class="mt-6 md:mt-0 inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-green-600 hover:bg-green-700 text-white font-medium shadow active:scale-95 transition"
+          >
+            <!-- Icon WA -->
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-6 h-6"
+              fill="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M20.52 3.48A11.83 11.83 0 0012.05.04C5.64.04.4 5.28.4 11.69a11.65 11.65 0 001.56 5.88L.19 23.96l6.59-1.73a11.83 11.83 0 005.3 1.31h.01c6.42 0 11.66-5.24 11.66-11.66a11.6 11.6 0 00-3.23-8.4zm-8.47 17.49h-.01a9.64 9.64 0 01-4.91-1.34l-.35-.21-3.91 1.03 1.05-3.8-.23-.39a9.61 9.61 0 01-1.47-5.12c0-5.32 4.33-9.65 9.65-9.65a9.6 9.6 0 016.82 2.82 9.32 9.32 0 012.84 6.77c0 5.32-4.33 9.65-9.64 9.65zm5.42-7.1c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.46-.88-.78-1.47-1.74-1.64-2.03-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.5-.17 0-.37-.02-.57-.02-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.1 4.49.71.3 1.27.48 1.7.62.71.22 1.35.19 1.86.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.32.17-1.42-.07-.1-.27-.17-.57-.32z"
+              />
+            </svg>
+
+            Hubungi via WhatsApp
+          </a>
+        </div>
+      </section>
+
+      <footer class="border-t py-6">
+        <div
+          class="max-w-7xl mx-auto px-6 flex items-center justify-between text-sm text-slate-500"
+        >
+          <div>© 2025 Sarang Walet • All rights reserved</div>
+          <div>Tasikmalaya</div>
+        </div>
+      </footer>
+    </main>
+
+    <script>
+      const waNumber = "6282298002313"; // Nomor WA kamu
+
+      document
+        .getElementById("wa-all-btn")
+        .addEventListener("click", function () {
+          let cards = document.querySelectorAll(".produk-card");
+
+          let message =
+            "Berikut Rincian Barang Yang Ready:\n\n";
+
+          cards.forEach((card, index) => {
+            const nama = card.querySelector("h3")?.innerText.trim();
+            const kode = card.querySelector("span")?.innerText.trim();
+
+            let text = card.querySelector("p")?.innerText;
+            let berat = text.match(/Berat:\s*(.*)/)?.[1] || "-";
+
+            message += `${index + 1}) ${nama}\n`;
+            message += `   Kode  : ${kode}\n`;
+            message += `   Berat : ${berat}\n`;
+            message += `   Harga : - \n`;
+            message += `   Penawaran Harga : \n\n`;
+          });
+
+          message += "Terima kasih.";
+
+          this.href = `https://wa.me/${waNumber}?text=${encodeURIComponent(
+            message
+          )}`;
+        });
+    </script>
+  </body>
+</html>
